@@ -4,7 +4,7 @@
 
 TradeCheck AI liest Handelsrechnung, Packliste und Ursprungszeugnis, findet Abweichungen zwischen den Dokumenten, schlägt HS-Codes (Zolltarifnummern) mit Zitat aus dem offiziellen Tarif vor und erstellt einen Anmeldungsentwurf für einen zugelassenen Zollagenten. Das System reicht nie selbst etwas ein: Jede Entscheidung trifft ein Mensch.
 
-Entwickelt von **Pratikkumar Hirpara**, 2026. Projekt für die Prüfung KI-Tool-Experte (IHK).
+Entwickelt von **Pratikkumar Hirpara**, 2026. Projekt für die Prüfung KI-Tool-Experte (IHK), **bestanden am 3. Dezember 2026**.
 
 *English summary: see the [end of this page](#english-summary).*
 
@@ -158,7 +158,7 @@ Alle Dokumente in `test-data/` sind **synthetisch** und als solche gekennzeichne
 
 ## English summary
 
-**TradeCheck AI** is an n8n workflow that checks import shipment documents (commercial invoice, packing list, certificate of origin) and suggests HS customs codes for a licensed customs broker to approve. Google Gemini reads the documents and suggests codes taken only from the official tariff, quoting the tariff text; plain code checks all numbers, rules and routing; a person makes every decision and nothing is submitted automatically.
+**TradeCheck AI** (final project for the German IHK certificate "KI-Tool-Experte", passed on 3 December 2026) is an n8n workflow that checks import shipment documents (commercial invoice, packing list, certificate of origin) and suggests HS customs codes for a licensed customs broker to approve. Google Gemini reads the documents and suggests codes taken only from the official tariff, quoting the tariff text; plain code checks all numbers, rules and routing; a person makes every decision and nothing is submitted automatically.
 
 - **Results (v1.2, 29 synthetic shipments):** 28 of 28 routed correctly, 23 of 23 planted problems caught, 0 false alarms, 57 of 57 HS codes correct on a 15 code test tariff, 0 of 3 AI outages failed unsafe.
 - **Business case:** for 300 shipments a month, about €2,648 saved per month, payback in 1.7 months, AI cost about 2.4 cents per shipment on the paid tier.
